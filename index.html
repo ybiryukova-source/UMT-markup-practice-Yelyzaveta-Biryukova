@@ -1,28 +1,488 @@
 <!DOCTYPE html>
 <html lang="uk">
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Майстерня печей</title>
-  </head>
 
-  <body>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Roboto+Slab:wght@400;500;700&display=swap" rel="stylesheet">
 
-    <header>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/1.1.0/modern-normalize.min.css">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
 
-    </header>
+<body>
 
-    <main>
+<header class="header">
+    <div class="container">
+        <a class="header-logo" href="./index.html">
+            <img class="header-logo-icon" src="./images/fire.svg" alt="Логотип Майстерня печей">
+            <span class="header-logo-text">
+                Майстерня<br>
+                печей
+            </span>
+        </a>
 
-    </main>
+        <nav class="header-navigation">
+            <ul class="header-navigation-list">
+                <li class="header-navigation-item">
+                    <a class="header-navigation-link" href="#about">Про нас</a>
+                </li>
+                <li class="header-navigation-item">
+                    <a class="header-navigation-link" href="#benefits">Переваги</a>
+                </li>
+                <li class="header-navigation-item">
+                    <a class="header-navigation-link" href="#catalog">Каталог</a>
+                </li>
+                <li class="header-navigation-item">
+                    <a class="header-navigation-link" href="#reviews">Відгуки</a>
+                </li>
+                <li class="header-navigation-item">
+                    <a class="header-navigation-link" href="#gallery">Галерея</a>
+                </li>
+                <li class="header-navigation-item">
+                    <a class="header-navigation-link" href="#contacts">Контакти</a>
+                </li>
+            </ul>
+        </nav>
 
-    <footer>
+        <button class="header-button" type="button">Замовити</button>
+    </div>
+</header>
 
-    </footer>
+<main>
 
-  </body>
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto">
+            <source src="./videos/hero.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Відчуйте неперевершене тепло та стиль
+                </h1>
+                <p class="hero-text">
+                    Наші печі та каміни створені для вашого комфорту.
+                    Вони поєднують елегантний дизайн з високою ефективністю.
+                </p>
+                <div class="hero-actions">
+                    <button class="hero-button" type="button">Замовити</button>
+                    <button class="hero-button-secondary" type="button">Детальніше</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <img class="about-image" src="./images/fireplace-socks-hearth-cozy.png" alt="Затишний камін у будинку">
+
+                <div class="about-content">
+                    <h2 class="about-title">Ваші експерти у обігріві</h2>
+                    <p class="about-text">
+                        Майстер печей спеціалізується на виробництві високоякісних печей та камінів.
+                        Ми пишаємося своєю майстерністю та прагнемо забезпечити максимальний комфорт для наших клієнтів.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+    <section class="section benefits" id="benefits">
+        <div class="container">
+            <h2 class="benefits-title">
+                Найкращі каміни та<br>
+                печі на ринку
+            </h2>
+
+            <ul class="benefits-list">
+                <li class="benefits-item">
+                    <img class="benefits-icon" src="./images/Vector.svg" alt="Досвід">
+                    <h3 class="benefits-item-title">Досвід та<br>Майстерність</h3>
+                </li>
+                <li class="benefits-item">
+                    <img class="benefits-icon" src="./images/Vector (3).svg" alt="Асортимент">
+                    <h3 class="benefits-item-title">Широкий<br>Асортимент</h3>
+                </li>
+                <li class="benefits-item">
+                    <img class="benefits-icon" src="./images/Vector (1).svg" alt="Сервіс">
+                    <h3 class="benefits-item-title">Комплексний<br>Сервіс</h3>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CATALOG SECTION -->
+    <section class="catalog section" id="catalog">
+        <div class="container">
+
+            <div class="catalog-header">
+                <div class="catalog-heading-wrapper">
+                    <h2 class="catalog-title">Каміни та печі</h2>
+                    <p class="catalog-subtitle">Широкий асортимент печей та камінів на будь-який смак</p>
+                </div>
+
+                <select class="catalog-select" name="category">
+                    <option value="all">Всі</option>
+                    <option value="top">Топ</option>
+                    <option value="standard">Стандарт</option>
+                </select>
+            </div>
+
+            <ul class="catalog-grid">
+
+                <li class="catalog-card">
+                    <img src="./images/Minimalist photo.png" alt="Піч-камін Теплий Дім">
+                    <h3>Піч-камін "Теплий Дім"</h3>
+                    <p>Класичний комфорт для вашої оселі.</p>
+                    <span>8 900 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/modern stove.png" alt="Сучасна піч Мінімаліст">
+                    <h3>Сучасна піч "Мінімаліст"</h3>
+                    <p>Елегантне тепло для сучасних інтер'єрів.</p>
+                    <span>27 300 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/Elegant.png" alt="Камін Гранд">
+                    <h3>Камін "Гранд"</h3>
+                    <p>Велич та затишок у вашій вітальні.</p>
+                    <span>42 400 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/Clean.png" alt="Пелетний котел Плюс">
+                    <h3>Пелетний котел "Плюс"</h3>
+                    <p>Рішення для економного опалення.</p>
+                    <span>33 000 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/Highlight.png" alt="Чавунна піч Надійний Жар">
+                    <h3>Чавунна піч "Надійний Жар"</h3>
+                    <p>Довговічність та стабільне тепло на роки.</p>
+                    <span>22 200 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/fireplace.png" alt="Електричний камін Миттєвий Затишок">
+                    <h3>Електричний камін "Миттєвий Затишок"</h3>
+                    <p>Атмосфера справжнього вогню без зусиль.</p>
+                    <span>31 800 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/Architectural.png" alt="Вбудований камін Прихована Краса">
+                    <h3>Вбудований камін "Прихована Краса"</h3>
+                    <p>Ідеальне поєднання дизайну та функціональності.</p>
+                    <span>29 900 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/Utilitarian.png" alt="Піч-булер'ян Потужне Тепло">
+                    <h3>Піч-булер'ян "Потужне Тепло"</h3>
+                    <p>Швидкий обігрів великих приміщень.</p>
+                    <span>18 900 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/Artistic.png" alt="Декоративний камін Естетика Вогню">
+                    <h3>Декоративний камін "Естетика Вогню"</h3>
+                    <p>Створіть унікальний акцент у своєму інтер'єрі.</p>
+                    <span>22 000 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/Rusti.png" alt="Дров'яна піч Традиція Тепла">
+                    <h3>Дров'яна піч "Традиція Тепла"</h3>
+                    <p>Перевірений часом спосіб зігріти ваш дім.</p>
+                    <span>15 000 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/Minimalist outdoor.png" alt="Садова піч Вечірні Вогні">
+                    <h3>Садова піч "Вечірні Вогні"</h3>
+                    <p>Додайте шарму вашим посиденькам на свіжому повітрі.</p>
+                    <span>13 500 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+                <li class="catalog-card">
+                    <img src="./images/Minimalist flat.png" alt="Аксесуари для камінів">
+                    <h3>Аксесуари для камінів "Досконалість у Деталях"</h3>
+                    <p>Все для безпечної та комфортної експлуатації.</p>
+                    <span>4 900 грн</span>
+                    <button type="button">Детальніше</button>
+                </li>
+
+            </ul>
+
+            <button class="catalog-more" type="button">Показати ще</button>
+
+        </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+
+        <div class="container">
+
+            <h2 class="reviews-title">
+                Що кажуть наші<br>
+                клієнти
+            </h2>
+
+            <div class="reviews-wrapper">
+
+                <article class="review-card">
+
+                    <div class="review-stars">
+                        <img src="./images/Vector (4).svg" alt="Зірка">
+                        <img src="./images/Vector (4).svg" alt="Зірка">
+                        <img src="./images/Vector (4).svg" alt="Зірка">
+                        <img src="./images/Vector (4).svg" alt="Зірка">
+                        <img src="./images/Vector (5).svg" alt="Зірка">
+                    </div>
+
+                    <p class="review-text">
+                        Ми довго шукали ідеальну піч для нашого заміського будинку, і
+                        "Майстерня Печей" перевершила всі наші очікування! Від першої
+                        консультації до фінального монтажу — все було на найвищому
+                        рівні. Майстри працювали швидко, чисто та дуже професійно.
+                        Піч "Теплий Дім" не тільки чудово вписалася в інтер'єр, але й
+                        забезпечує неймовірний затишок та ефективне тепло. Щиро
+                        вдячні за вашу майстерність.
+                    </p>
+
+                    <p class="review-author">
+                        Олена Петренко, м. Львів
+                    </p>
+
+                </article>
+
+                <article class="review-card">
+
+                    <div class="review-stars">
+                        <img src="./images/Vector (4).svg" alt="Зірка">
+                        <img src="./images/Vector (4).svg" alt="Зірка">
+                        <img src="./images/Vector (4).svg" alt="Зірка">
+                        <img src="./images/Vector (4).svg" alt="Зірка">
+                        <img src="./images/Vector (4).svg" alt="Зірка">
+                    </div>
+
+                    <p class="review-text">
+                        Я ціную якість та надійність, тому обрав "Майстерню Печей"
+                        для встановлення пелетного котла. Мене вразив широкий
+                        асортимент та глибокі знання консультантів. Вони допомогли
+                        підібрати модель, яка ідеально підійшла під мої потреби в
+                        енергоефективності. Монтаж був виконаний бездоганно, всі
+                        терміни дотримані. Вже кілька місяців котел працює
+                        бездоганно, а економія на опаленні — відчутна. Рекомендую
+                        всім!
+                    </p>
+
+                    <p class="review-author">
+                        Андрій Ковальчук, м. Київ
+                    </p>
+
+                </article>
+
+            </div>
+
+            <div class="reviews-buttons">
+
+                <button type="button" class="reviews-button" aria-label="Попередній відгук">
+                    <img src="./images/Slider Arrow.svg" alt="Попередній">
+                </button>
+
+                <button type="button" class="reviews-button" aria-label="Наступний відгук">
+                    <img src="./images/Slider Arrow (1).svg" alt="Наступний">
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Галерея</h2>
+
+            <div class="gallery-wrapper">
+                <div class="gallery-column">
+                    <img src="./images/fireplace-area.png" alt="Камін у зоні відпочинку" class="gallery-item fireplace-area">
+                    <img src="./images/stylish.png" alt="Стильний камін" class="gallery-item stylish">
+                    <img src="./images/woman.png" alt="Дівчина з собакою біля каміна" class="gallery-item woman">
+                </div>
+
+                <div class="gallery-column">
+                    <img src="./images/happy.png" alt="Щаслива родина біля каміна" class="gallery-item happy">
+                    <img src="./images/burn.png" alt="Полум'я у каміні" class="gallery-item burn">
+                    <img src="./images/beautiful.png" alt="Красива кімната з каміном" class="gallery-item beautiful">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contacts" id="contacts">
+        <div class="container">
+
+            <h2 class="section-title">Контакти</h2>
+
+            <div class="contacts-wrapper">
+
+                <div class="contacts-info">
+
+                    <div class="contact-item">
+                        <img
+                            src="./images/mail.svg"
+                            alt="Email"
+                            width="27"
+                            height="22">
+
+                        <h3>Електронна пошта</h3>
+
+                        <a href="mailto:info@warmthcomfort.com">
+                            info@warmthcomfort.com
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <img
+                            src="./images/call.svg"
+                            alt="Телефон"
+                            width="27"
+                            height="27">
+
+                        <h3>Телефон</h3>
+
+                        <a href="tel:+15551234567">
+                            +1 (555) 123-4567
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <img
+                            src="./images/location_on.svg"
+                            alt="Адреса"
+                            width="27"
+                            height="27">
+
+                        <h3>Магазин</h3>
+
+                        <p>вул. Гетьмана Мазепи 15, Львів</p>
+                    </div>
+
+                </div>
+
+                <div class="contacts-map">
+                    <img
+                        src="./images/9a3547b8596008e5d42f983e0251b5ed30d50079.png"
+                        alt="Карта розташування магазину"
+                        width="832"
+                        height="516">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-wrapper">
+
+            <a class="footer-logo" href="./index.html">
+                <img
+                    class="footer-logo-icon"
+                    src="./images/fire.svg"
+                    alt="Логотип">
+
+                <span class="footer-logo-text">
+                    Майстерня<br>
+                    печей
+                </span>
+            </a>
+
+            <nav class="footer-navigation">
+                <ul class="footer-navigation-list">
+                    <li>
+                        <a href="#about">Про нас</a>
+                    </li>
+                    <li>
+                        <a href="#benefits">Переваги</a>
+                    </li>
+                    <li>
+                        <a href="#catalog">Каталог</a>
+                    </li>
+                    <li>
+                        <a href="#reviews">Відгуки</a>
+                    </li>
+                    <li>
+                        <a href="#gallery">Галерея</a>
+                    </li>
+                    <li>
+                        <a href="#contacts">Контакти</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <ul class="footer-social-list">
+                <li>
+                    <a
+                        class="footer-social-link"
+                        href="#"
+                        aria-label="Facebook">
+                        <img
+                            src="./images/Facebook.svg"
+                            alt="Facebook">
+                    </a>
+                </li>
+                <li>
+                    <a
+                        class="footer-social-link"
+                        href="#"
+                        aria-label="Instagram">
+                        <img
+                            src="./images/Instagram.svg"
+                            alt="Instagram">
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+
+        <p class="footer-copyright">
+            © 2025 Майстерня Печей. Усі права захищені.
+        </p>
+
+    </div>
+</footer>
+
+<script src="./js/main.js"></script>
+</body>
 </html>
